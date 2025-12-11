@@ -2,6 +2,7 @@
 🚀 AI-Augmented SRE Assistant (MCP Server Suite)
 Modern SRE tooling powered by the Model Context Protocol (MCP)
 Kubernetes Debugging • Log Analysis • Deployment Insights • AI On-Call Automation
+
 📌 Overview
 
 This project implements a set of production-grade MCP (Model Context Protocol) servers that enable an LLM (ChatGPT, Claude, etc.) to interact directly with real SRE/DevOps systems in a safe, permissioned, deterministic way.
@@ -167,6 +168,7 @@ Use tools from deployment_server:
 Explain if the deployment is healthy and if all replicas are updated.
 
 🧩 Architecture Diagram
+```
               +------------------+
               |   LLM Client     |
               | (ChatGPT/Claude) |
@@ -181,3 +183,4 @@ Explain if the deployment is healthy and if all replicas are updated.
 +-------+-------+ +-------+--------+ +---------+---------+
         |                 |                    |
  Kubernetes API     App Log Files        K8s Deployment API
+ ```
