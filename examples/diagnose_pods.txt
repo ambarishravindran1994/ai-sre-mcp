@@ -1,0 +1,6 @@
+Use tools from the k8s server:
+- list_pods
+- describe_pod
+- get_logs
+
+Diagnose why checkout-service pod is restarting.

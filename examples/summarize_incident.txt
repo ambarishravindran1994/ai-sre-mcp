@@ -1,0 +1,38 @@
+MCP Summarize Incident Examples
+
+Example 1: Kubernetes Pod CrashLoopBackOff
+
+User Input: “Our payments-api pod is in CrashLoopBackOff. Logs show a
+NullPointerException after connecting to Redis.”
+
+MCP Agent Summary: - Impact: Payments API partially unavailable. - Root
+Cause (Likely): NullPointerException triggered during Redis connection
+initialization. - Affected Component: payments-api deployment. - Next
+Steps: Verify Redis connection string; roll back recent deployment;
+check connection secrets.
+
+------------------------------------------------------------------------
+
+Example 2: High Latency on Login Service
+
+User Input: “Login service latency jumped from 50ms to 900ms after
+deploying version v3.2. Error rate unchanged.”
+
+MCP Agent Summary: - Impact: Slower login experience for users. - Root
+Cause (Likely): Regression in v3.2 causing increased DB query time. -
+Affected Component: login-service v3.2. - Next Steps: Compare DB query
+plan pre/post deployment; consider rollback; enable tracing sampling to
+20% for deeper visibility.
+
+------------------------------------------------------------------------
+
+Example 3: Node Disk Pressure Event
+
+User Input: “Node ip-10-0-2-14 is showing DiskPressure and evicting
+pods.”
+
+MCP Agent Summary: - Impact: Pods evicted, service degradation
+possible. - Root Cause (Likely): Disk usage > 85% threshold. - Affected
+Component: Kubernetes node ip-10-0-2-14. - Next Steps: Clean temp logs;
+verify log rotation; drain and cordon node if required; add node to
+cluster autoscaling group.

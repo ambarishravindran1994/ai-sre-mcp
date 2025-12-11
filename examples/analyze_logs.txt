@@ -1,0 +1,5 @@
+Use tools from log_server:
+- list_logs
+- get_log
+
+Analyze logs from "payments-api.log" and highlight anomalies.
