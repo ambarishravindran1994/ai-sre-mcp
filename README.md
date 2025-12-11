@@ -24,12 +24,17 @@ Automate safe SRE workflows
 This repository is designed to be both a learning reference and a portfolio project demonstrating the future of AI-augmented DevOps & SRE.
 
 🧠 What This Project Demonstrates
+```
 ✔ How MCP works in real-world SRE tasks
 ✔ How LLMs can safely inspect infra without full access
 ✔ How to expose tools and resources to an AI
 ✔ How AI can help debug, analyze, and automate SRE workflows
 ✔ A complete working example of AI + Infra convergence (2026 skillset)
+```
+
+
 📁 Repository Structure
+```
 ai-sre-mcp/
 │
 ├── servers/
@@ -44,8 +49,10 @@ ai-sre-mcp/
 │
 ├── README.md
 └── requirements.txt
+```
 
 ⚙️ Capabilities
+```
 🔹 1. Kubernetes Debugging Server
 
 Tools exposed:
@@ -105,6 +112,8 @@ Post-deployment verification
 Canary analysis
 
 Rollout stability checks
+
+```
 
 📦 Installation & Setup
 1. Clone the repository
