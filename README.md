@@ -1,4 +1,4 @@
-# AI-Augnemted SRE Assistant
+# AI-Augmented SRE Assistant
 🚀 AI-Augmented SRE Assistant (MCP Server Suite)
 Modern SRE tooling powered by the Model Context Protocol (MCP)
 Kubernetes Debugging • Log Analysis • Deployment Insights • AI On-Call Automation
